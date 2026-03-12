@@ -1,6 +1,6 @@
 # Hi, I'm Agha Ali 👋
 
-🎓 Bs Software Engineering Student | Python & AI Developer
+🎓 Software Engineer | Python & AI Developer
 💻 Enthusiastic about learning modern technologies, writing clean code, and building AI & automation projects
 
 ## 🔹 Skills & Technologies
