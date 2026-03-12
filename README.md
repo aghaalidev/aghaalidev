@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Agha Ali 👋
 
-<!--
-**aghaalidev/aghaalidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bs Software Engineering Student | Python & AI Developer
+💻 Enthusiastic about learning modern technologies, writing clean code, and building AI & automation projects
 
-Here are some ideas to get you started:
+## 🔹 Skills & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python | OOP | Problem Solving
+* AI & Local LLMs (Mistral, Ollama)
+* Desktop Automation (PyAutoGUI, Pyperclip)
+* Voice Recognition & Virtual Assistants
+* Git & GitHub
+
+## 🔹 Projects
+
+### Mega Projects
+
+* [Jarvis Voice Assistant](https://github.com/aghaalidev/jarvis-voice-assistant)
+  Voice-activated AI assistant with web automation and local AI model integration.
+  ![Jarvis Demo](https://via.placeholder.com/300x150.png?text=Jarvis+Demo)
+
+* [Auto-Reply AI Chatbot](https://github.com/aghaalidev/auto-reply-ai-chatbot)
+  WhatsApp bot that automatically replies to messages using a local AI model in Roman Urdu.
+  ![Auto-Reply Bot Demo](https://via.placeholder.com/300x150.png?text=Auto-Reply+Bot)
+
+### Mini Projects
+
+* [Snake Water Gun Game](https://github.com/aghaalidev/snake-water-gun-game)
+  Classic childhood game implemented in Python.
+
+* [Perfect Guess Game](https://github.com/aghaalidev/perfect-guess-game)
+  Number guessing game with hints and attempt tracking.
+
+## 🔹 Connect with Me
+
+* [LinkedIn](https://www.linkedin.com/in/aghaalidev)
+* [GitHub](https://github.com/aghaalidev)
+
