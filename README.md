@@ -17,11 +17,11 @@
 
 * [Jarvis Voice Assistant](https://github.com/aghaalidev/jarvis-voice-assistant)
   Voice-activated AI assistant with web automation and local AI model integration.
-  ![Jarvis Demo](https://via.placeholder.com/300x150.png?text=Jarvis+Demo)
+  
 
 * [Auto-Reply AI Chatbot](https://github.com/aghaalidev/auto-reply-ai-chatbot)
   WhatsApp bot that automatically replies to messages using a local AI model in Roman Urdu.
-  ![Auto-Reply Bot Demo](https://via.placeholder.com/300x150.png?text=Auto-Reply+Bot)
+  
 
 ### Mini Projects
 
@@ -33,6 +33,6 @@
 
 ## 🔹 Connect with Me
 
-* [LinkedIn](https://www.linkedin.com/in/aghaalidev)
+* [LinkedIn](www.linkedin.com/in/agha-ali-517576327)
 * [GitHub](https://github.com/aghaalidev)
 
